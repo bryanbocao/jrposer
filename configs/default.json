@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "description": "32-class segment-safe retraining recipe; not an exact historical-run claim",
+  "n_classes": 32,
+  "target_fps": 25,
+  "seq_len": 125,
+  "hidden": 512,
+  "layers": 2,
+  "batch_size": 256,
+  "seed": 50,
+  "lr": 0.0003,
+  "har_epochs": 200,
+  "jre_epochs": 300,
+  "pe_epochs": 100,
+  "data_root": "data/dataset_work",
+  "smpl_file": "models/SMPL_male.pkl",
+  "jre_pretrain_activation": "relu",
+  "jre_pose_activation": "relu",
+  "jre_loss": "mse",
+  "segment_safe_windows": true,
+  "frame_agg_mode": "window_weighted",
+  "jitter_mode": "window"
+}
